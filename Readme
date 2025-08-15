@@ -1,0 +1,63 @@
+Fantasy Battle Game
+A simple turn-based combat game written in Python. Players choose a character class and battle against an Evil Wizard using attacks, healing, and special abilities.
+
+📋 Features
+Four playable classes: Warrior, Mage, Archer, Paladin
+
+Unique special abilities and defensive moves for each class
+
+Randomized damage for dynamic gameplay
+
+Healing and stat display options
+
+Evil Wizard opponent with regeneration and counterattacks
+
+🚀 Getting Started
+Requirements
+Python 3.x
+
+How to Run
+Clone or download the repository
+
+Open a terminal and navigate to the project folder
+
+Run the game:
+
+bash
+python battle_game.py
+🎮 Gameplay Instructions
+Choose your character class at the start
+
+Use the action menu to:
+
+Attack
+
+Use your class’s special ability
+
+Heal
+
+Use a defensive move
+
+View your current stats
+
+Defeat the Evil Wizard before your health reaches zero
+
+🧩 Character Classes
+Class	Health	Attack Power	Special Ability	Defensive Move
+Warrior	140	25	Power Shot	Shield Block
+Mage	110	30	Cast Spell	Magic Shield
+Archer	120	20	Poison Arrow	Quick Evade
+Paladin	130	25	Holy Hell	Divine Shield
+EvilWizard	150	15	Regenerate (self)	—
+📁 File Structure
+plaintext
+battle_game.py         # Main game file
+Character class        # Base class with attack, heal, and stats
+Warrior, Mage, etc.    # Subclasses with unique abilities
+EvilWizard class       # Enemy with regeneration and attack
+📌 Notes
+Damage is randomized within a range for each attack
+
+Healing and defensive moves restore health up to the character’s max
+
+The game ends when either the player or the Evil Wizard is defeated
