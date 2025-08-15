@@ -1,4 +1,4 @@
-import random#imported the random moduke to randomize damage
+import random  # imported the random module to randomize damage
 # Base Character class
 class Character:
     def __init__(self, name, health, attack_power):
@@ -56,11 +56,11 @@ class Mage(Character):
         print(f"{self.name} casts a spell on {opponent.name} for {random_damage} damage!")
         if opponent.health <= 0:
             print(f"{opponent.name} has been defeated!")
-    def magicShield(self):
+    def magic_shield(self):
         self.health += 5
         if self.health > self.max_health:
             self.health = self.max_health
-        print(f"{self.name} uses MagicShield and gains 5 health! Current health: {self.health}")
+        print(f"{self.name} uses Magic Shield and gains 5 health! Current health: {self.health}")
 
 
 
@@ -130,8 +130,7 @@ def create_character():
     elif class_choice == '3':
         return Archer(name)  # Add Archer class here
     elif class_choice == '4':
-        return Paladin(name)# Add Paladin class here
-        pass
+        return Paladin(name)  # Add Paladin class here
     else:
         print("Invalid choice. Defaulting to Warrior.")
         return Warrior(name)
@@ -170,7 +169,7 @@ def battle(player, wizard):
             elif isinstance(player, Warrior):
                 player.shield_block()
             elif isinstance(player, Mage):
-                player.magicShield()
+                player.magic_shield()
         elif choice == '5':
             player.display_stats()
         else:
